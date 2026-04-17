@@ -1,0 +1,14 @@
+[build-system]
+requires = ["hatchling >= 1.26"]
+build-backend = "hatchling.build"
+
+[project]
+name = "calpolyhorizonpy"
+version = "0.1.3"
+description = "A package containing all the math and algorithms used at Cal Poly SLO for Aerospace Engineering ADCS Projects and the Horizon Simulation Framework."
+authors = [
+    { name = "Eric A. Mehiel", email = "emehiel@calpoly.edu" },
+]
+license = "MIT"
+readme = "README.md"
+dependencies = ["numpy>=2.3"] # List any packages your code needs to run here
